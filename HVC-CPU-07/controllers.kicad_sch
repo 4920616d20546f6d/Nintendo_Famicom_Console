@@ -7487,40 +7487,40 @@
 			)
 		)
 		(pin "12"
-			(uuid "e1715c58-396b-4c93-82b4-dfd6357d91f3")
+			(uuid "e1715c58-396b-4c93-82b4-dfd6357d91f5")
 		)
 		(pin "8"
-			(uuid "8b0c7f33-5b81-4969-a0a7-03221f940371")
+			(uuid "8b0c7f33-5b81-4969-a0a7-03221f940374")
 		)
 		(pin "9"
-			(uuid "0cef197a-d67d-438a-812c-15cf984e36b3")
+			(uuid "0cef197a-d67d-438a-812c-15cf984e36b5")
 		)
 		(pin "7"
 			(uuid "8d4aedab-90ab-4abb-b08a-997b68fa635c")
 		)
 		(pin "6"
-			(uuid "870bfa65-6106-4679-b65c-f9860f6e58bb")
+			(uuid "870bfa65-6106-4679-b65c-f9860f6e58bd")
 		)
 		(pin "4"
-			(uuid "6af30a7d-4b60-4f52-b818-708b465f7c5a")
+			(uuid "6af30a7d-4b60-4f52-b818-708b465f7c5c")
 		)
 		(pin "1"
 			(uuid "9382b114-874c-46d8-b1e7-86b5d196ecee")
 		)
 		(pin "11"
-			(uuid "53a966cf-3fcf-4b0e-b84f-9ff93c4dbbac")
+			(uuid "53a966cf-3fcf-4b0e-b84f-9ff93c4dbbae")
 		)
 		(pin "3"
-			(uuid "7fbf67fd-a181-4b6b-903a-16f535779c3d")
+			(uuid "7fbf67fd-a181-4b6b-903a-16f535779c3f")
 		)
 		(pin "5"
-			(uuid "5c595e3d-995f-4bcd-b6ae-ca626646b188")
+			(uuid "5c595e3d-995f-4bcd-b6ae-ca626646b18a")
 		)
 		(pin "2"
-			(uuid "115a1dcc-5dd2-45f5-bce6-e4d550b8bbb8")
+			(uuid "115a1dcc-5dd2-45f5-bce6-e4d550b8bbba")
 		)
 		(pin "10"
-			(uuid "fa7adba5-1b8c-4a90-808c-8fa3f5959420")
+			(uuid "fa7adba5-1b8c-4a90-808c-8fa3f5959422")
 		)
 		(instances
 			(project "HVC-CPU-07"
